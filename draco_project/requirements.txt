@@ -1,0 +1,7 @@
+# Draco implementation: agents registered with Draco, RAG capability from BOND, routing and limits by Draco.
+bond-rag[web,langgraph,local] @ git+https://github.com/AmartyaRanjan/Bond.git
+draco-harness @ git+https://github.com/AmartyaRanjan/Draco.git
+pypdf
+python-docx
+pytest
+pytest-asyncio

@@ -1,0 +1,13 @@
+# LangChain implementation (from scratch, no BOND, no Draco)
+langchain
+langchain-community
+langchain-ollama
+langchain-huggingface
+langchain-text-splitters
+langchain-chroma
+sentence-transformers
+pypdf
+docx2txt
+rank_bm25
+pytest
+pytest-asyncio
